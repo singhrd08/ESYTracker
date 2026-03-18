@@ -1,0 +1,21 @@
+[
+  {
+    "id": "IT-0001",
+    "name": "Kistler 6125C PT",
+    "cat": "General",
+    "mfr": "Kister",
+    "model": "6125C",
+    "mfrSerial": "123456",
+    "location": "Drawer 440",
+    "date": "2026-03-18T20:46:23.225Z",
+    "comments": [
+      {
+        "text": "Test Item",
+        "date": "2026-03-18T20:46:23.225Z"
+      }
+    ],
+    "checkedOutTo": null,
+    "checkedOutDate": null,
+    "checkoutLog": []
+  }
+]
